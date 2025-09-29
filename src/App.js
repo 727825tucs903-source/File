@@ -36,6 +36,7 @@ export default function App() {
       <Navbar />
       <Dashboard />
     </AuthProvider>
+    //sdjfhkdhsk
   );
 }
 
