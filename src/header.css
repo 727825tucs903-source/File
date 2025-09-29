@@ -1,0 +1,20 @@
+.Header{
+    border: 1px solid grey;
+    background-color: #f1eded;
+}
+
+.menuHeader
+.UlHeader{
+    display: flex;
+    list-style-type: none;
+    font-family: Inter,serif;
+    font-size: 20px;
+    width: auto;
+    justify-content: space-between;
+    color: rgb(0, 0, 0, 0.8);
+    padding: 0px;
+    margin: 0;
+    height: 45px;
+    align-items: center;
+
+}

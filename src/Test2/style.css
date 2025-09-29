@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  padding: 12px 20px;
+  color: white;
+}
+
+.logo {
+  margin: 0;
+  font-size: 20px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.login {
+  background: #27ae60;
+  color: white;
+}
+
+.btn.logout {
+  background: #e74c3c;
+  color: white;
+}
+
+.dashboard {
+  padding: 30px;
+  text-align: center;
+}
+
+.welcome {
+  color: #27ae60;
+  font-size: 22px;
+}
+
+.please {
+  color: #e74c3c;
+  font-size: 22px;
+}
